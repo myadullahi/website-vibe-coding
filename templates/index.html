@@ -1,0 +1,37 @@
+{% extends "base.html" %}
+{% block title %}{{ business_name }} - Welcome{% endblock %}
+{% block content %}
+<section class="card" style="position: relative;">
+  <div class="pill" style="display: inline-flex; align-items: center; gap: 8px; padding: 6px 13px; border-radius: 999px; background: rgba(15, 17, 23, 0.95); border: 1px solid rgba(156, 163, 175, 0.35); font-size: 0.75rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); margin-bottom: 18px;">
+    <span style="width: 7px; height: 7px; border-radius: 999px; background: radial-gradient(circle, #f5e3c3, #d4af7a); box-shadow: 0 0 0 3px rgba(212, 175, 122, 0.35);"></span>
+    <span>Welcome aboard</span>
+  </div>
+  <h1>Your journey with <span class="accent">{{ business_name }}</span> starts here.</h1>
+  <h2>{{ tagline }}. Thoughtfully outfitted Mercedes Sprinter comfort for road trips, retreats, and unforgettable escapes under the stars.</h2>
+  <div style="display: inline-flex; align-items: center; gap: 10px; padding: 12px 16px; border-radius: 16px; background: rgba(23, 26, 34, 0.9); border: 1px solid rgba(212, 175, 122, 0.28); margin-bottom: 24px;">
+    <span style="width: 28px; height: 28px; border-radius: 999px; background: radial-gradient(circle, #f5e3c3, #d4af7a); display: flex; align-items: center; justify-content: center; font-size: 14px;">✦</span>
+    <p style="font-size: 0.9rem; color: var(--muted); margin: 0;">Step into a <strong style="color: var(--accent-gold-strong);">private, elevated travel space</strong> — your van, your schedule, your adventure.</p>
+  </div>
+  <div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-bottom: 20px;">
+    <a href="/rates" class="btn-primary">View rates & availability</a>
+    <a href="/contact" class="btn-primary" style="background: transparent; color: var(--accent-gold-strong); border: 1px solid rgba(212, 175, 122, 0.55); box-shadow: none;">Contact us</a>
+  </div>
+  <div style="display: flex; flex-wrap: wrap; gap: 10px; font-size: 0.8rem; color: var(--muted);">
+    <span style="padding: 5px 10px; border-radius: 999px; border: 1px solid rgba(156, 163, 175, 0.35); background: rgba(15, 17, 23, 0.95);">Mercedes Sprinter Van</span>
+    <span style="padding: 5px 10px; border-radius: 999px; border: 1px solid rgba(156, 163, 175, 0.35); background: rgba(15, 17, 23, 0.95);">Day & weekend trips</span>
+    <span style="padding: 5px 10px; border-radius: 999px; border: 1px solid rgba(156, 163, 175, 0.35); background: rgba(15, 17, 23, 0.95);">Retreats & special occasions</span>
+  </div>
+</section>
+
+<section class="card" style="display: grid; grid-template-columns: 1fr 1fr; gap: 24px; align-items: center;">
+  <div>
+    <h3 style="font-size: 1.1rem; margin-bottom: 8px;">Celestial Sprinter</h3>
+    <p style="color: var(--muted); font-size: 0.9rem; margin-bottom: 16px;">Premium Mercedes Sprinter van — spacious seating, smooth ride, refined interior for your next escape.</p>
+    <a href="/van" class="btn-primary">Explore the van</a>
+  </div>
+  <div style="border-radius: 16px; background: radial-gradient(circle at top, rgba(245, 227, 195, 0.06), transparent 60%), linear-gradient(135deg, rgba(23, 26, 34, 0.95), rgba(11, 13, 18, 0.98)); border: 1px solid rgba(212, 175, 122, 0.32); padding: 24px; text-align: center;">
+    <div style="font-size: 3rem; margin-bottom: 8px;">🚐</div>
+    <p style="font-size: 0.85rem; color: var(--muted);">Mercedes · Premium Class</p>
+  </div>
+</section>
+{% endblock %}

@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+{% block title %}FAQ - {{ business_name }}{% endblock %}
+{% block content %}
+<section class="card">
+  <h1>Frequently Asked <span class="accent">Questions</span></h1>
+  <h2>Common questions about our Mercedes Sprinter van rentals</h2>
+
+  <div style="margin-top: 24px;">
+    <details style="padding: 16px 0; border-bottom: 1px solid var(--border-subtle);">
+      <summary style="cursor: pointer; font-weight: 500; color: var(--text);">What is included in the rental?</summary>
+      <p style="margin-top: 12px; color: var(--muted); line-height: 1.6;">The rental includes the Mercedes Sprinter van. Specific inclusions (mileage, insurance, etc.) will be outlined in your rental agreement. Contact us for details.</p>
+    </details>
+    <details style="padding: 16px 0; border-bottom: 1px solid var(--border-subtle);">
+      <summary style="cursor: pointer; font-weight: 500; color: var(--text);">What is the minimum rental period?</summary>
+      <p style="margin-top: 12px; color: var(--muted); line-height: 1.6;">We offer flexible options from day trips to extended getaways. Minimum periods may vary — reach out for current availability.</p>
+    </details>
+    <details style="padding: 16px 0; border-bottom: 1px solid var(--border-subtle);">
+      <summary style="cursor: pointer; font-weight: 500; color: var(--text);">Do I need special insurance?</summary>
+      <p style="margin-top: 12px; color: var(--muted); line-height: 1.6;">Insurance requirements will be discussed at booking. We'll guide you through the process.</p>
+    </details>
+    <details style="padding: 16px 0; border-bottom: 1px solid var(--border-subtle);">
+      <summary style="cursor: pointer; font-weight: 500; color: var(--text);">Where do I pick up and return the van?</summary>
+      <p style="margin-top: 12px; color: var(--muted); line-height: 1.6;">Pickup and return locations will be confirmed when you book. Contact us to discuss your area.</p>
+    </details>
+    <details style="padding: 16px 0;">
+      <summary style="cursor: pointer; font-weight: 500; color: var(--text);">What is your cancellation policy?</summary>
+      <p style="margin-top: 12px; color: var(--muted); line-height: 1.6;">Cancellation terms will be provided at booking. We aim to be flexible when possible.</p>
+    </details>
+  </div>
+
+  <p style="margin-top: 24px; color: var(--muted); font-size: 0.9rem;">Still have questions? Use our <strong style="color: #67e8f9;">chat widget</strong> or <a href="/contact" style="color: #67e8f9;">contact us</a> directly.</p>
+</section>
+{% endblock %}

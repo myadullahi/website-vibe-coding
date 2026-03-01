@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+{% block title %}The Van - {{ business_name }}{% endblock %}
+{% block content %}
+<section class="card">
+  <h1>Meet the <span class="accent">Celestial Sprinter</span></h1>
+  <h2>Premium Mercedes Sprinter van for elevated getaways</h2>
+  <p style="margin-bottom: 24px; color: var(--muted); line-height: 1.7;">
+    Our Mercedes Sprinter is thoughtfully outfitted for comfort and adventure. Spacious seating, a smooth ride, and a refined interior make it ideal for road trips, retreats, and special occasions.
+  </p>
+
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; margin-bottom: 24px;">
+    <div style="padding: 16px; border-radius: 16px; background: rgba(18, 18, 42, 0.6); border: 1px solid var(--border-subtle);">
+      <div style="font-size: 1.5rem; margin-bottom: 8px;">🪑</div>
+      <strong>Spacious seating</strong>
+      <p style="font-size: 0.85rem; color: var(--muted); margin-top: 4px;">Comfortable capacity for your group</p>
+    </div>
+    <div style="padding: 16px; border-radius: 16px; background: rgba(18, 18, 42, 0.6); border: 1px solid var(--border-subtle);">
+      <div style="font-size: 1.5rem; margin-bottom: 8px;">🛣️</div>
+      <strong>Smooth ride</strong>
+      <p style="font-size: 0.85rem; color: var(--muted); margin-top: 4px;">Mercedes engineering for the road</p>
+    </div>
+    <div style="padding: 16px; border-radius: 16px; background: rgba(18, 18, 42, 0.6); border: 1px solid var(--border-subtle);">
+      <div style="font-size: 1.5rem; margin-bottom: 8px;">✨</div>
+      <strong>Refined interior</strong>
+      <p style="font-size: 0.85rem; color: var(--muted); margin-top: 4px;">Premium finishes and amenities</p>
+    </div>
+  </div>
+
+  <p style="color: var(--muted); font-size: 0.9rem;">More details and photos coming soon. <a href="/contact" style="color: #67e8f9;">Contact us</a> for specific questions about the van.</p>
+</section>
+{% endblock %}
